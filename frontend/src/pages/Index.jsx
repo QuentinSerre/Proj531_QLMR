@@ -1,13 +1,11 @@
 
-function Mapage() {
+export default function Index() {
 
   return (
     <>
       <section>
-        <h1>mapaeg</h1>
+        <h1>Acceuil</h1>
       </section>
     </>
   )
 }
-
-export default Mapage

@@ -1,0 +1,148 @@
+footer {
+  padding: 1rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 2.5rem 1.5rem;
+  background-color: #2A2756;
+  border: 1px solid #7B61FF;
+  border-radius: 12px;
+  color: #fff;
+}
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-haut {
+  align-items: flex-start;
+}
+
+.footer-marque {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 420px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-logo img {
+  height: 56px;
+  width: auto;
+}
+
+.footer-nom {
+  font-size: 1.8rem;
+  font-style: italic;
+  background: linear-gradient(90deg, #a855f7, #f472b6, #fb7185);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.footer-marque p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer-reseaux {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.4rem;
+}
+
+.footer-reseaux a {
+  color: #fff;
+  display: flex;
+  transition: opacity 0.2s;
+}
+
+.footer-reseaux a:hover {
+  opacity: 0.7;
+}
+
+.footer-colonnes {
+  display: flex;
+  gap: 3rem;
+}
+
+.footer-colonne h4 {
+  margin: 0 0 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.footer-colonne ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.footer-colonne a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: opacity 0.2s;
+}
+
+.footer-colonne a:hover {
+  opacity: 0.7;
+}
+
+.footer-bas {
+  align-items: center;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #9ca3af;
+}
+
+.footer-bas p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-links a {
+  color: #fff;
+  font-size: 0.85rem;
+  text-decoration: underline;
+}
+
+.footer-links a:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 1.5rem;
+  }
+
+  .footer-colonnes {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .footer-bas {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

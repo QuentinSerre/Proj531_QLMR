@@ -1,4 +1,9 @@
 import "../styles/Footer.css";
+import logo from "../assets/images/frog-purple-purple.png";
+import iconGithub from "../assets/icons/github-brands-solid-full 1.png";
+import iconInstagram from "../assets/icons/instagram-brands-solid-full 1.png";
+import iconLinkedin from "../assets/icons/square-linkedin-brands-solid-full 1.png";
+import iconX from "../assets/icons/x-twitter-brands-solid-full 1.png";
 
 export default function Footer() {
 
@@ -9,15 +14,23 @@ export default function Footer() {
             <div className="footer-content footer-haut">
                 <div className="footer-marque">
                     <div className="footer-logo">
-                    <img src="/logo.png" alt="Logo QLMR" />
+                    <img src={logo} alt="Logo QLMR" />
                     <span className="footer-nom">QLMR</span>
                     </div>
                     <p>Le meilleur de la culture internet réunit en un seul et MEME endroit.</p>
                     <div className="footer-reseaux">
-                    <a href="#" aria-label="X">< /></a>
-                    <a href="#" aria-label="Instagram"><FaInstagram /></a>
-                    <a href="#" aria-label="LinkedIn"><FaLinkedin /></a>
-                    <a href="#" aria-label="GitHub"><FaGithub /></a>
+                    <a href="#" aria-label="X">
+                        <img src={iconX}  />
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <img src={iconInstagram}  />
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <img src={iconLinkedin}  />
+                    </a>
+                    <a href="#" aria-label="GitHub">
+                        <img src={iconGithub}  />
+                    </a>
                     </div>
                 </div>
                 <div className="footer-colonnes">
